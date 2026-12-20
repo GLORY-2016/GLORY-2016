@@ -16,11 +16,14 @@ My interests span network infrastructure, defensive security, Windows automation
 
 ## 02 / Selected projects
 
-| Project | Purpose |
-| :--- | :--- |
-| [**NetSec Forge**](https://github.com/GLORY-2016/NetSec-Forge) | Streamline the setup of Windows environments for networking, security and development. |
-| [**SmartUpdate**](https://github.com/GLORY-2016/SmartUpdate) | Explore a more convenient approach to software and driver updates. |
-| [**Personal portfolio**](https://oussemanouri.me) | Document my projects and technical journey. |
+| Project | What you can do | Try it |
+| :--- | :--- | :--- |
+| [**SmartUpdate**](https://github.com/GLORY-2016/SmartUpdate) | Find a missing Windows driver and export an offline report for a PC without internet access. | [Windows release](https://github.com/GLORY-2016/SmartUpdate/releases/latest) |
+| [**NetSec Forge**](https://github.com/GLORY-2016/NetSec-Forge) | Pick a set of development and networking tools, then reuse the setup on another Windows machine. | [Windows release](https://github.com/GLORY-2016/NetSec-Forge/releases/latest) |
+| [**NetLab**](https://github.com/GLORY-2016/oussema.github.io/tree/main/netlab) | Trace a ping across two subnets, inspect ARP tables or simulate a fault. | [Run the lab](https://oussemanouri.me/netlab/) |
+| [**IT support challenges**](https://github.com/GLORY-2016/oussema.github.io/tree/main/challenges) | Diagnose eight simulated support tickets in a browser terminal and verify your fixes. | [Try a ticket](https://oussemanouri.me/challenges/) |
+
+[Explore my portfolio](https://oussemanouri.me/) · [Home lab](https://oussemanouri.me/homelab/) · [Network tools](https://oussemanouri.me/tools/)
 
 ## 03 / Technical toolkit
 
